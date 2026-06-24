@@ -1,0 +1,845 @@
+<body>
+    <nav>
+        <img src="PalmPay _ Say yes to more/imgi_1_logo.0wv~imdq~cwkl.png" alt="">
+        <ul>
+            <li>Company</li>
+            <li>Personal</li>
+            <li>Business</li>
+            <li>Impact</li>
+            <li>Newsroom</li>
+            <li><a href="https://www.palmpay.com/company/productDownload/"><button>Log In</button></a></li>
+            <div id="country">
+                <img src="PalmPay _ Say yes to more/imgi_2_NG.png" alt="">
+                <option value="Nigeria">Nigeria</option>
+                <img src="PalmPay _ Say yes to more/imgi_3_Frame.0mx3a2dj71q2l.png" alt="">
+            </div>
+        </ul>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero1">
+            <h1>The Smarter Way
+                to Bank is Here</h1>
+            <p>Tools to help you pay, earn, save and
+                grow - all in one app</p>
+            <div class="app">
+                <img src="PalmPay _ Say yes to more/imgi_4_googlePlay.10a42l7j6egjk.png" alt="">
+                <img src="PalmPay _ Say yes to more/imgi_5_appStore.13rh-5r8ebl.b.png" alt="">
+            </div>
+            <div id="license">
+                <div id="cbn">
+                    <span>Licenced by
+                        the CBN </span>
+                    <img src="PalmPay _ Say yes to more/imgi_34_cbn-logoce1bb8a4-8c3d-41.png" alt="">
+                </div>
+                <div id="ndic">
+                    <span>Deposits
+                        insured by </span>
+                    <img src="PalmPay _ Say yes to more/imgi_35_ndic-logo692f8635-19ab-46.png" alt="">
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="hero-image">
+            <img src="PalmPay _ Say yes to more/GroupHero4d45664d-962a-45.png" alt="">
+        </div>
+    </div>
+    <div class="section1">
+        <img src="PalmPay _ Say yes to more/imgi_7_bannera8a622c8-5a92-4e.png" alt="">
+    </div>
+    <div class="section2">
+        <div id="people">Built For People Going Places</div>
+        <div id="earn">Earn more, save smarter, and level up your life</div>
+
+        <div class="verve">
+            <div class="card-holder">
+                <div class="card-one">
+                    <h3>Unlimited Free Transfers</h3>
+                    <p style="text-align: center;">Fast, free & reliable transfers to other PalmPay users and banks</p>
+                </div>
+                <div class="card-one">
+                    <h3>Up to 20% Savings Interest</h3>
+                    <p>Earn interest daily, withdraw anytime</p>
+                </div>
+                <div class="card-one">
+                    <h3>Cashback on bills & more</h3>
+                    <p>Get rewarded for your everyday spending</p>
+                </div>
+            </div>
+            <div>
+                <img src="PalmPay _ Say yes to more/imgi_8_skatedc7a5674-a34a-4e.png" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="section3">
+        <div>
+            <h3>Stop paying to send <br> money</h3>
+            <p>PalmPay gives you <br>
+                <span>unlimited free bank transfers</span><br>
+                - no daily limits, no hidden fees.
+            </p>
+            <h5>99.95% success rate within 10 seconds!</h5>
+        </div>
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_9_friendde28b7a3-ba24-40.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="section4">
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_10_man2fbe4333-1784-4b.jpg" alt="">
+        </div>
+        <div>
+            <h3>Earn up to 20% on <br> your savings <br>
+                <p>
+                    You work hard for your money. We work just as hard for you. Pick from <span>flexible and fixed
+                        plans</span> to help you reach your goals faster.
+                </p>
+                <h5>Interest paid daily. Withdraw anytime.</h5>
+        </div>
+    </div>
+
+    <div class="section3">
+        <div>
+            <h3>A debit card that <br> works</h3>
+            <p>Shop online & in-store. Enjoy <br>
+                lower fees and exclusive <br>
+                merchant offers.
+            </p>
+            <h5>Transact & earn rewards daily!</h5>
+        </div>
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_11_cardc0446b7c-0f0a-49.png" alt="">
+        </div>
+    </div>
+
+    <div class="section4">
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_12_girl8d8a28aa-9ae2-47.jpg" alt="">
+        </div>
+        <div>
+            <h3>Get credit when you <br> need it</h3>
+            <p>
+                With instant approval and
+                transparent pricing, credit on
+                PalmPay helps you move forward.
+            </p>
+            <h5>Fuel your next move</h5>
+        </div>
+    </div>
+
+    <div class="section3">
+        <div>
+            <h3>Cashback on bills & <br> more</h3>
+            <p>From airtime and bills to shopping, <br>
+                get extra value when paying with <br>
+                PalmPay.
+            </p>
+            <h5>Transact & earn rewards daily!</h5>
+        </div>
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_13_boy7507e911-efb3-48.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="section4">
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_14_famlily4e071cff-a8b0-45.jpg" alt="">
+        </div>
+        <div>
+            <h3>Life happens. Be <br> covered.</h3>
+            <p>
+                Get quick, reliable protection
+                for health, phones, and more -
+                no paperwork needed.
+            </p>
+            <h5>Interest paid daily. Withdraw anytime.</h5>
+        </div>
+    </div>
+
+    <div class="section5">
+        <h2>Your money's safe space</h2>
+        <div id="safe">
+            <div id="first">
+                <span>Licensed by
+                    the CBN </span>
+                <img src="PalmPay _ Say yes to more/imgi_37_cb72964df6-4054-47.png" alt="">
+            </div>
+            <div id="second">
+                <span>Deposits
+                    insured by </span>
+                <img src="PalmPay _ Say yes to more/imgi_38_ndic9117b2cc-810a-44.png" alt="">
+            </div>
+        </div>
+
+        <div class="reliability">
+            <div>
+                <h3>Licenced by the CBN</h3>
+                <p>We are fully licensed by the Central Bank of Nigeria, so you can bank with confidence knowing your
+                    money is always in safe hands.</p>
+            </div>
+            <hr id="hr">
+            <div>
+                <h3>Reliable</h3>
+                <p>We safeguard your data and funds with advanced encryption, fraud detection, and multiple
+                    authentication layers.</p>
+            </div>
+            <hr id="hr">
+            <div>
+                <h3>24/7 Support</h3>
+                <p>Our customer care and fraud desk are available 24/7, with in-app reporting tools for instant support
+                    whenever you need it.</p>
+            </div>
+        </div>
+    </div>
+    <div class="section6">
+        <h3>Loved by 40 Million Users</h3>
+        <p id="highest">We are the highest-rated fintech app in Africa, with a 4.6*
+            rating on the Google Play Store across 1.09 million reviews. </p>
+        <div id="review">
+            <div id="customer">
+                <div id="olamide"><img src="PalmPay _ Say yes to more/imgi_15_image112dec9a3-a2e3-42.png"
+                        alt=""><span>Olamide Michael Olatunji</span></div>
+                <div id="star"><img src="PalmPay _ Say yes to more/imgi_16_image59a9253c-a029-4e.png"
+                        alt=""><span>8/18/25</span></div>
+
+                <p>PalmPay has been a game changer for me. Transactions are always fast and reliable, and I love the
+                    convenience of paying bills and sending money instantly without stress. The app is very easy to use,
+                    and the cashback rewards make it even better. Their loan and savings options are also quite helpful.
+                    Overall, PalmPay makes digital banking simple, quick, and rewarding. I highly recommend it!</p>
+            </div>
+
+            <div id="customer">
+                <div id="olamide"><img src="PalmPay _ Say yes to more/imgi_17_image2751ecc0-85bf-4e.png"
+                        alt=""><span>Anna</span></div>
+                <div id="star"><img src="PalmPay _ Say yes to more/imgi_16_image59a9253c-a029-4e.png"
+                        alt=""><span>8/19/25</span></div>
+
+                <p>One of the best banking apps at the moment. Quick transactions, PalmPoints, betting discounts, and
+                    Coupon that reward users. In fact, it's the only banking app with so many benefits for its users.
+                    For me, it's PalmPay forever. Highly recommended for an amazing banking experience.</p>
+            </div>
+        </div>
+
+        <div id="store">
+            <img src="PalmPay _ Say yes to more/imgi_18_googlePlayBlack.14g4bi4t0cot0.png" alt="">
+            <img src="PalmPay _ Say yes to more/imgi_19_appStoreBlack.0qykkv_gwm7n7.png" alt="">
+        </div>
+    </div>
+
+    <div class="section7">
+        <div>
+            <img src="PalmPay _ Say yes to more/imgi_20_test14cd7c07-4b3b-45.png" alt="">
+        </div>
+        <div style="margin-top: 90px;">
+            <p>Download the</p>
+            <p>PalmPay app now</p>
+            <p>and discover a</p>
+            <p>smarter way to bank</p>
+            <div id="application">
+                <img src="PalmPay _ Say yes to more/imgi_18_googlePlayBlack.14g4bi4t0cot0.png" alt="">
+                <img src="PalmPay _ Say yes to more/imgi_19_appStoreBlack.0qykkv_gwm7n7.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="section8">
+        <h5>Join <span>40 million</span> users who love PalmPay</h5>
+
+        <div id="bank">
+            <img src="PalmPay _ Say yes to more/imgi_4_googlePlay.10a42l7j6egjk.png" alt="">
+            <img src="PalmPay _ Say yes to more/imgi_5_appStore.13rh-5r8ebl.b.png" alt="">
+        </div>
+    </div>
+
+    <footer>
+        <div id="footer1">
+            <div id="footer-images">
+                <div id="palmpay"><img src="PalmPay _ Say yes to more/imgi_21_logoLight.03t~axsww.wio.png" alt=""></div>
+                <img id="footer-image" src="PalmPay _ Say yes to more/imgi_22_centralBank.06l989er.04u6.png" alt="">
+                <img id="footer-image" src="PalmPay _ Say yes to more/imgi_23_PCI.0w5q6fm.2bxmb.png" alt="">
+                <img id="footer-image" src="PalmPay _ Say yes to more/imgi_24_NDIC.0bs_dau9n0-75.png" alt="">
+                <img id="footer-image" src="PalmPay _ Say yes to more/imgi_25_NDPC.0154fag4w-0ns.png" alt="">
+                <img id="footer-image" src="PalmPay _ Say yes to more/imgi_26_fccpc.0y3b.s2nlhbue.png" alt="">
+            </div>
+ 
+            <div id="footer-list">
+            <div>
+                <h4>Personal</h4>
+                    <li>PalmPay App</li>
+                    <li>Send and Receive Money</li>
+                    <li>Bill Payment</li>
+                    <li>Buy and Shop</li>
+                
+            </div>
+            <div>
+                <h4>Business</h4>
+                    <li>Payin</li>
+                    <li>Payout</li>
+                    <li>POS</li>
+                    <li>Pay with Transfer</li>
+                    <li>Business Account</li>
+                    <li>Management</li>
+                    <li>Agent Network</li>
+            </div>
+            <div>
+                <h4>Company</h4>
+                    <li>About</li>
+                    <li>Blog</li>
+                    <li>Press and Media</li>
+                    <li>Contact</li>
+                    <li>Careers</li>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                    <li>Privacy Policy</li>
+                    <li>Terms & Conditions</li>
+                    <li>Complaints</li>
+                    <li>Loan Privacy Policy</li>
+            </div>
+            </div>
+        </div>
+        <div id="socials">
+            <a href="https://www.instagram.com/palmpayapp_ng/"><img src="PalmPay _ Say yes to more/imgi_27_Instagram.0qexvee4uptuz.png" alt=""></a>
+            <a href="https://www.facebook.com/palmpayapp.ng"><img src="PalmPay _ Say yes to more/imgi_28_Facebook.0~6b8u1cml9r1.png" alt=""></a>
+            <a href="https://twitter.com/palmpay_ng"><img src="PalmPay _ Say yes to more/imgi_29_XCorp.09ny3zlbgmy9r.png" alt=""></a>
+            <a href="https://www.linkedin.com/palmpay/"><img src="PalmPay _ Say yes to more/imgi_30_LinkedIn.0cv9kyd6~li6..png" alt=""></a>
+        </div>
+        <div id="rights">
+            © 2026 PalmPay. All rights reserved.
+        </div>
+        <hr id="footer-hr">
+      <div id="footer-details">PalmPay is a financial service provided by PalmPay Limited, licensed and regulated by the Central Bank of Nigeria (CBN). Deposits are insured by the Nigerian Deposit Insurance Corporation (NDIC). Loan services on PalmPay are provided by Flexi Microfinance Bank Limited, licensed by the Central Bank of Nigeria (CBN). We empower individuals and businesses with payments solutions, high-yield investment opportunities, and easy-to-use tools for financial management. We are a global company with a presence in Nigeria, Ghana, Tanzania, and the United Kingdom.</div>
+    </footer>
+</body>
+<style>
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav {
+    display: flex;
+    background-color: white;
+    align-items: center;
+    padding: 15px 50px;
+    position: fixed;
+    top: 0px;
+}
+nav img{
+    width: 10%;
+    margin-left: 23px;
+}
+nav ul{
+    display: flex;
+    gap: 73px;
+    align-items: center;
+}
+nav li{
+    list-style: none;
+    font-size: 17px;
+    font-weight: 500;
+    color: #18191F;
+}
+nav button{
+    background-color: #6D46DB;
+    color: white;
+    font-size: 75%;
+    font-weight: 200;
+    padding: 10px 0px;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 230%;
+    
+}
+#country{
+    border: 1px solid none;
+    padding: 8px 0px;
+    border-radius: 25px;
+    background-color: #F7F7FB;
+    display: flex;
+}
+#country img{
+    width: 10%;
+    margin-right: 10px;
+}
+.hero-section{
+    display: flex;
+    /* background-color: #8F00FF; */
+    background-image: url(imgi_33_Backgrounded7fa1f5-08f5-45.png);
+    gap: 120px;
+    align-items: center;
+}
+.hero-section .hero1{
+    margin-left: 50px;
+    margin-top: 100px;
+}
+.hero-section h1{
+    font-size: 60px;
+    color: white;
+    width: 100%;
+    text-shadow: 3px 5px 1px rgba(0, 0, 0, 0.7);
+}
+.hero-section p{
+    color: white;
+    font-size: 27px;
+    font-weight: 100;
+    width: 80%;
+    margin-top: 40px;
+}
+.app img{
+    margin-top: 47px;
+    width: 32%;
+    gap: 20px;
+}
+#license{
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+}
+#license span{
+    font-size: 9px;
+    color: white;
+    width: 50px;
+}
+#cbn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#cbn img{
+    width: 13%;
+}
+#ndic{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#ndic img{
+    width: 20%;
+}
+.hero-image img{
+    margin-top: 30px;
+    width: 63%;
+}
+.section1{
+    background-color: #6F06C0;
+    
+}
+.section1 img{
+    padding: 20px 230px;
+    width: 100%;
+}
+.section2{
+    /* margin-top: 50px; */
+    background-color: white;
+}
+#people{
+    color: #490181;
+    font-size: 49px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 50px;
+}
+#earn{
+    text-align: center;
+    font-size: 26px;
+    font-weight: 300;
+    margin-top: 20px;
+    color: #8F00FF;
+}
+.verve{
+    display: flex;
+    align-items: center;
+    gap: 130px;
+}
+.verve img{
+    width: 100%;
+}
+.card-holder{
+    display: flex;
+    flex-direction: column;
+    padding: 120px;
+    gap: 35px;
+}
+.card-holder .card-one{
+    background-color: #490181;
+    padding: 30px 30px;
+    border-radius: 15px;
+    box-shadow: 1px 13px 1px #FFD74C;
+}
+.card-holder h3{
+    font-size: 21px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+}
+.card-holder p{
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+}
+.section3{
+    display: flex;
+    background-color: #F0F0FF;
+    gap: 70px;
+    /* padding: 50px; */
+    justify-content: center;
+}
+.section3 h3{
+    font-size: 50px;
+    font-weight: 700;
+    color: #490181;
+    margin-top: 100px;
+    /* margin-left: 50px; */
+    text-shadow: 3px 5px 1px rgba(0, 0, 0, 0.2);
+}
+.section3 p{
+    font-size: 28px;
+    font-weight: 400;
+    color: #490181;
+    /* margin-left: 50px; */
+    margin-top: 60px;
+    text-shadow: 3px 5px 1px rgba(0, 0, 0, 0.1);
+}
+.section3 span{
+    color: #8F00FF;
+}
+.section3 h5{
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    background-color: #8F00FF;
+    color: white;
+    margin-top: 60px;
+    padding: 20px 10px;
+    width: 500px;
+    /* margin-left: 50px; */
+    box-shadow: 7px 7px 1px #FFB800;
+}
+.section3 img{
+    border-radius: 25px;
+    object-fit: cover;
+    width: 520px;
+    height: 500px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.section4{
+    display: flex;
+    background-image: url(imgi_39_TopBannerBackgrounddda482b7-0e07-41.png);
+    gap: 70px;
+    justify-content: center;
+    /* padding: 50px; */
+}
+.section4 h3{
+    font-size: 50px;
+    text-align: right;
+    font-weight: 700;
+    color: #490181;
+    margin-top: 160px;
+    /* margin-left: 50px; */
+    text-shadow: 3px 5px 1px rgba(0, 0, 0, 0.2);
+}
+.section4 p{
+    font-size: 28px;
+    font-weight: 400;
+    color: #490181;
+    text-align: right;
+    width: 470px;
+    /* margin-left: 50px; */
+    margin-top: 60px;
+    text-shadow: 3px 5px 1px rgba(0, 0, 0, 0.1);
+}
+.section4 span{
+    color: #8F00FF;
+}
+.section4 h5{
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    background-color: #8F00FF;
+    color: white;
+    margin-top: 60px;
+    padding: 20px 10px;
+    width: 500px;
+    /* margin-left: 50px; */
+    box-shadow: 7px 7px 1px #FFB800;
+}
+.section4 img{
+    border-radius: 25px;
+    object-fit: cover;
+    width: 520px;
+    height: 500px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.section5{
+    background-color: #E4F1FB;
+    padding: 80px 50px;
+}
+.section5 h2{
+    font-size: 50px;
+    font-weight: 700;
+    color: #490181;
+    text-align: center;
+    text-shadow: rgba(0, 0, 0, 0.1) 0px 5px 2px;
+}
+#safe{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+#first span{
+    font-size: 15px;
+    font-weight: 700;
+    width: 105px;
+    color: #4D0683;
+}
+#first{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+#first img{
+    width: 37px;
+}
+#second span{
+    font-size: 15px;
+    font-weight: 700;
+    width: 100px;
+    color: #4D0683;
+}
+#second{
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+#second img{
+    width: 76px;
+}
+.reliability{
+    margin-top: 80px;
+    display: flex;
+    text-align: center;
+    gap: 90px;
+}
+.reliability h3{
+    color: #4D0683;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.reliability p{
+    color: #490181;
+    font-size: 16px;
+    font-weight: 500;
+    width: 260px;
+    /* letter-spacing: -4%; */
+    line-height: 160%;
+    /* font-family: Poppins, sans-serif !important; */
+}
+#hr{
+    border: 1.4px solid #490181;
+    height: 170px;
+}
+.section6{
+    background-color: #E6C5FF;
+    padding: 50px;
+}
+.section6 h3{
+    color: #4D0683;
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+}
+#highest{
+    color: #4D0683;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: center;
+    /* width: 600px; */
+    padding: 20px 280px;
+}
+#review{
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+#customer{
+    /* display: flex; */
+    background-color: white;
+    padding: 40px 40px;
+    width: 440px;
+    border-radius: 50px;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+#customer p{
+    margin-top: 14px;
+    color: black;
+    font-size: 17px;
+    /* width: 320px; */
+    font-weight: 400;
+    line-height: 1.4;
+}
+#customer img{
+    width: 13%;
+}
+#olamide{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+#olamide span{
+    color: black;
+    font-size: 16px;
+}
+#star{
+    margin-top: 10px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+#star img{
+    width: 23%;
+}
+#store{
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+#store img{
+    width: 14%;
+}
+.section7 {
+    display: flex;
+    background-image: url(imgi_39_TopBannerBackgrounddda482b7-0e07-41.png);
+    object-fit: cover;
+    object-position: bottom;
+    padding: 50px 70px;
+}
+.section7 p{
+    font-size: 43px;
+    color: #4D0683;
+    font-weight: 700;
+    line-height: 120%;
+}
+.section7 img{
+    width: 70%;
+    
+}
+#application{
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+#application img{
+    width: 35%;
+}
+.section8{
+    display: flex;
+    padding: 25px 70px;
+    justify-content: space-between;
+    gap: 0px;
+    align-items: center;
+    background: url(imgi_41_footerBg.0ehbqz15_4v0l.png), linear-gradient(91deg, #341d77 -96.5%, #7446db 106% );
+    background-size: cover;
+    background-position: center;
+    /* width: 100%; */
+}
+.section8 h5{
+    font-size: 32px;
+    color: white;
+    font-weight: 600;
+    /* padding-right: 75px; */
+    /* margin-left: 70px; */
+    width: 150%;
+    
+}
+.section8 span{
+    font-size: 37px;
+    font-weight: 900;
+}
+#bank{
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+}
+#bank img{
+    width: 50%;
+}
+footer{
+    background-color: #1E1E1E;
+}
+#palmpay img{
+     width: 33%;
+    margin-bottom: 0px;
+}
+#footer-images{
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+#footer-image{
+    width: 46%;
+}
+#footer1{
+    /* margin-left: 50px; */
+    display: flex;
+    padding: 35px 70px;
+}
+#footer-list{
+    display: flex;
+    gap: 160px;
+}
+#footer-list li{
+    list-style: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #D9DBE1;
+    width: 200%;
+    margin-top: 12px;
+}
+#footer-list h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+#socials{
+    display: flex;
+    margin-left: 85%;
+    
+}
+#socials img{
+    width: 70%;
+}
+#rights{
+    color: #D9DBE1;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left: 70px;
+    margin-top: 25px;
+}
+#footer-hr{
+    border: 0.6px solid #262626;
+    margin-top: 20px;
+}
+#footer-details{
+     padding: 25px 70px;
+     color: RGBA(255, 255, 255, 0.3);
+     font-size: 15px;
+     line-height: 24.22px;
+     font-weight: 400;
+}
+</style>
+
+using this url https://www.palmpay.com/nigeria/ , make my code responsive for different screen sizes without altering my own code that i sent to you
